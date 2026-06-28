@@ -101,8 +101,11 @@ SELECT * FROM popular_genre WHERE RowNo <= 1;
 * **Strategic Insight:** Relational analytics verify that Rock is our core user acquisition funnel. Licensing and promoting prominent Rock artists should remain our top content procurement strategy.
 
 ---
-
 ## 📈 Final Recommendations
 1. **Geographic Focus:** Reallocate 15% of general marketing spend toward hyper-local ads in high-performing cities like **Prague**.
 2. **Loyalty Infrastructure:** Launch exclusive perks for top-tier loyalty brackets (e.g., users like **František**).
 3. **Inventory Strategy:** Expand licensing deals for premium Rock catalogs to keep our primary conversion funnel healthy.
+
+---
+## 🎥 Youtube Video
+[See the Youtube Video Here](https://youtu.be/BKChdZno1qY)
